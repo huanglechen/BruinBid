@@ -1,0 +1,69 @@
+{
+  "dependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^13.5.0",
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^12.4.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.5",
+    "react-scripts": "5.0.1",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "cross-env NODE_OPTIONS=--no-deprecation react-scripts start",
+    "start:verbose": "react-scripts start",
+    "server": "nodemon server/index.js",
+    "dev": "concurrently \"npm:server\" \"npm:start\"",
+    "seed": "node server/seed.js",
+    "seed:reset": "node server/seed.js --reset",
+    "seed:init": "node server/seed.js --init-schema --reset",
+    "build": "react-scripts build",
+    "test": "npm run test:all",
+    "test:core": "cross-env CI=true concurrently \"npm run test:unit\" \"npm run test:auth\" \"npm run test:access-control\"",
+    "test:all": "cross-env CI=true npm run test:core && npm run test:e2e && npm run test:acceptance && npm run test:stress",
+    "test:unit": "react-scripts test",
+    "test:e2e": "playwright test",
+    "test:acceptance": "cucumber-js --config cucumber.mjs",
+    "test:stress": "node scripts/run-stress.js",
+    "test:access-control": "node --test server/security/accessControl.test.js",
+    "test:auth": "node --test server/middleware/auth.test.js",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.1.0",
+    "@playwright/test": "^1.50.1",
+    "artillery": "^2.0.27",
+    "concurrently": "^9.1.2",
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.10",
+    "serve": "^14.2.1",
+    "supertest": "^7.0.0"
+  },
+  "proxy": "http://localhost:4000"
+}

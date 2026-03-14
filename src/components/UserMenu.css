@@ -1,0 +1,23 @@
+.user-menu-container {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+.greeting {
+    color: #f3f1f1;
+    font-weight: 700;
+    cursor: default;
+}
+
+.nav-pill--ghost {
+    border-color: rgba(255, 255, 255, 0.5);
+    color: #fff;
+    background: transparent;
+}
+
+.nav-pill--ghost:hover {
+    background: rgba(255, 255, 255, 0.12);
+}

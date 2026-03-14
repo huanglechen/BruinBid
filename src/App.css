@@ -1,0 +1,326 @@
+.App {
+  text-align: left;
+}
+
+.nav-shell {
+  background: linear-gradient(120deg, #0d47a1, #1976d2);
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  position: relative;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nav-brand {
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #fff;
+}
+
+.nav-brand span {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.nav-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-group.nav-auth {
+  margin-left: auto;
+}
+
+.nav-greeting {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.nav-pill {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  padding: 6px 16px;
+  cursor: pointer;
+  min-width: auto;
+  height: 36px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+  appearance: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-pill:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.nav-pill--primary {
+  background: #fff;
+  color: #0d47a1;
+  border-color: #fff;
+}
+.nav-pill--primary:hover {
+  background: #e3f2fd;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a237e;
+  text-decoration: none;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nav-button,
+.nav-bar button {
+  box-sizing: border-box;
+  font: inherit;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(120deg, #0d47a1, #1976d2);
+  color: #fff;
+  padding: 0 16px;
+  cursor: pointer;
+  min-width: 140px;
+  height: 40px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  box-shadow: 0 8px 18px rgba(13, 71, 161, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.2s ease, opacity 0.2s ease;
+}
+.nav-button--gold {
+  background: linear-gradient(120deg, #fbc02d, #f57f17);
+  color: #2c2000;
+  box-shadow: 0 8px 18px rgba(245, 127, 23, 0.28);
+}
+
+.nav-button:disabled,
+.nav-bar button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.nav-button:hover,
+.nav-bar button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(13, 71, 161, 0.28);
+  background: linear-gradient(120deg, #0b3d91, #1565c0);
+}
+.nav-button--gold:hover {
+  box-shadow: 0 10px 20px rgba(245, 127, 23, 0.32);
+  background: linear-gradient(120deg, #f9a825, #ef6c00);
+}
+.nav-button:active,
+.nav-bar button:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 14px rgba(13, 71, 161, 0.22);
+}
+.nav-button--gold:active {
+  box-shadow: 0 6px 14px rgba(245, 127, 23, 0.26);
+}
+.bid-pill {
+  border-radius: 999px;
+  min-width: 110px;
+  padding: 10px 16px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  background: transparent;
+}
+.bid-pill span {
+  font-size: 12px;
+  color: #666;
+}
+.bid-pill strong {
+  font-size: 16px;
+}
+.bid-pill.active {
+  border-width: 2px;
+  background: rgba(26, 35, 126, 0.08);
+}
+.custom-bid-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #d0d7ff;
+  border-radius: 999px;
+  padding: 6px 14px;
+  max-width: 320px;
+}
+.custom-bid-pill.active {
+  border: 2px solid #1a237e;
+}
+.custom-bid-pill input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-hero {
+  background: linear-gradient(135deg, #f6f8ff 0%, #e6edff 55%, #dce6ff 100%);
+  color: #0b1f4f;
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 14px 30px rgba(12, 35, 102, 0.08);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 11px;
+  margin: 0 0 6px;
+  opacity: 0.85;
+}
+
+.search-title {
+  margin: 0 0 6px;
+  font-size: 28px;
+  letter-spacing: -0.3px;
+}
+
+.search-subtitle {
+  margin: 0 0 12px;
+  color: #30436b;
+}
+
+.search-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  align-items: end;
+  margin-top: 12px;
+  position: relative;
+}
+
+.search-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.search-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  letter-spacing: 0.01em;
+}
+
+.search-field span {
+  opacity: 0.8;
+}
+
+.search-field input,
+.search-field select {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid rgba(16, 38, 102, 0.15);
+  background: #fdfefe;
+  color: #0b1f4f;
+  padding: 10px 12px;
+  font: inherit;
+  outline: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.search-field input:focus,
+.search-field select:focus {
+  border-color: #1a237e;
+  background: #eef3ff;
+}
+
+.search-field option {
+  color: #111;
+}
+
+.search-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-input svg {
+  color: #5a6aa3;
+}
+
+.search-input input {
+  border: none;
+  background: transparent;
+  padding-left: 4px;
+  box-shadow: none;
+}
+
+.search-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  grid-column: 1 / -1;
+  margin-top: 4px;
+}
+
+.search-chip {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(26, 35, 126, 0.08);
+  color: #0b1f4f;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.reset-button {
+  border-radius: 999px;
+  border: 1px solid rgba(26, 35, 126, 0.28);
+  background: transparent;
+  color: #0b1f4f;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.reset-button:hover {
+  background: rgba(26, 35, 126, 0.08);
+  border-color: rgba(26, 35, 126, 0.45);
+}
+
+@media (max-width: 720px) {
+  .search-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,188 @@
+/* features/users/ProfilePage.css */
+
+.profile-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.profile-avatar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.profile-avatar img,
+.profile-avatar-placeholder {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #1a237e;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* TABS STYLING */
+.profile-tabs {
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.tab-link {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #666;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+    margin-bottom: -2px; /* Overlap the bottom border */
+}
+
+.tab-link:hover {
+    color: #1a237e;
+    background-color: #f8f9fa;
+}
+
+/* React Router automatically adds this class to the active NavLink */
+.tab-link.active {
+    color: #1a237e;
+    border-bottom: 2px solid #1a237e;
+}
+
+.msg-button {
+    padding: 6px 10px;
+    background-color: #1a237e;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.bio-editor {
+    display: flex;
+    flex-direction: column;
+    gap: 8
+    px;
+    margin-top: 6px;
+}
+
+.ghost-button {
+    border: 1px solid #d1d5e9;
+    background: #f7f8fe;
+    color: #1a237e;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.bio-editor textarea {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #d5d9f6;
+    padding: 10px;
+    font: inherit;
+    min-height: 90px;
+    background: #f7f8fe;
+}
+
+.bio-label {
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #555;
+    display: inline-block;
+    margin-bottom: 4px;
+}
+
+.sr-only {
+    border: 0;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+    white-space: nowrap;
+}
+
+.bio-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.bio-status {
+    color: #1a237e;
+}
+
+.bio-display {
+    margin: 0;
+}
+
+.bio-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.bio-edit-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.bio-edit-row input {
+    flex: 1;
+    min-width: 240px;
+    border-radius: 8px;
+    border: 1px solid #d5d9f6;
+    padding: 10px;
+    background: #f7f8fe;
+    height: 10px;
+}
+
+.bio-actions.inline {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+    justify-content: flex-start;
+}
+
+.bio-actions.inline button {
+    display: inline-flex;
+    align-items: center;
+    height: 40px;
+}
+
+.bio-counter {
+    color: #555;
+}
+
+.avatar-status {
+    color: #1a237e;
+}
